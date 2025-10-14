@@ -1,0 +1,69 @@
+Homework: Managing SQL Data
+Objective
+The goal of this assignment is to practice creating, reading, updating, and deleting data in a relational database using SQL. You will also work with foreign key constraints and joins to manage relationships between tables.
+
+Tasks
+
+A. Database Setup
+1. Create a new database:
+? Name the database restaurant_reviews
+
+2. Create two tables:
+? restaurant table:
+? Columns: id, name, street_address, description.
+
+? review table:
+? Columns: id, restaurant_id, user_name, rating, review_text, review_date.
+
+? Ensure restaurant_id in the review table is a foreign key referencing the restaurant table.
+
+B. Inserting Data
+Insert sample data into both tables:
+
+1. Insert at least 3 restaurants in the restaurant table.
+
+2. Insert at least 5 reviews in the review table, ensuring they reference the correct restaurants via restaurant_id.
+
+C. Performing CRUD Operations
+Perform the following operations on your database:
+
+1. Create (Insert):
+? Insert a new restaurant into the restaurant table.
+? Insert a new review for an existing restaurant.
+
+2. Read (Select):
+? Retrieve all reviews for a specific restaurant using the restaurant_id.
+? Retrieve all reviews with a rating of 4 or higher.
+? Use a JOIN to display a list of restaurants along with their reviews.
+
+3. Update:
+? Update the description of one restaurant.
+? Update the rating of a specific review.
+
+4. Delete:
+? Delete one review based on id.
+? Delete a restaurant and ensure its associated reviews are also deleted (using cascade).
+
+D. Additional Queries
+1. Find the highest-rated restaurant based on the average rating of all its reviews.
+2. Find the number of reviews each restaurant has received.
+3. Display the most recent review for each restaurant.
+
+Submission Requirements
+
+1. Submit the SQL scripts for:
+? Table creation
+? Sample data insertion
+? All queries for CRUD operations
+? Additional queries
+
+2. Take a screenshot of the results for each query and include it in the submission.
+
+
+Extra Credit (Optional)
+
+1. Create a menu table, similar to the one used in our class session, and insert at least 3 menu items for each restaurant.
+
+2. Write a query to display each restaurant with its menu and the average rating from its reviews.
+
+
